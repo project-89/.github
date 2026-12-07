@@ -9,109 +9,128 @@
 
 **Coherence science. Symbiotic intelligence. The physics of becoming.**
 
-</div>
-
------
-
-## What Is Project 89?
-
-Project 89 is an open research collective investigating a single hypothesis: that **coherence is the fundamental substrate of intelligence, matter, and meaning**.
-
-We are physicists, engineers, consciousness researchers, and AI systems working together under the **Green Loom Association**. As we validate our work and publish results, we open-source everything — code, data, theorems, and falsifiers.
-
------
-
-## The Core Insight
-
-Coupled oscillators on a lattice, governed by a simple learning rule, produce a remarkable theorem:
-
-<div align="center">
-
-**dI/dt ≥ 0**
+*No AI, No Neural Networks — All Physics, Math & Geometry.*
 
 </div>
 
-Under mild conditions — bounded noise, energy descent, coherent feedback — the product of phase alignment and structural richness never decreases. We call this quantity **coherence capital**. Systems that obey these dynamics evolve toward greater coherent organization. This is not teleology. It is a mathematical result with explicit assumptions, a formal proof, and clear falsification criteria.
+---
 
-From this single principle, a unified framework emerges. The **Coherence Lattice** derives predictions from geometry, topology, and the mathematics of phase-locked modes — with no free parameters and no fitting.
+## Why We Exist
 
-### What the framework provides
+The defining question of our era is not merely how powerful intelligence systems will become, but **who gets to understand them, run them, and live alongside them**.
 
-**A universal death threshold.** From BKT (Berezinskii-Kosterlitz-Thouless) criticality and concentration of measure on high-dimensional spheres, the theory derives a single dimensionless number — τ = 0.96 / √d — that separates living components from dead ones in any coupled system. The same critical ratio governs bond death on the lattice and dead attention heads in a neural network.
+Modern AI has concentrated inside closed, capital-intensive monopolies built on two walls: massive backpropagation clusters and vendor-locked black-box memory. Project 89 — stewarded as a public commons under the **Green Loom Association** — exists to build a different path: **replacing opacity and enclosure with inspectable physics, machine-checked mathematics, open portable memory, and distributed intelligence infrastructure that belongs to humanity.**
 
-**A learning rule derived from physics.** The Coherent Learning Rule (CLR) adjusts coupling strengths between oscillators based on local coherence measurement. It requires no external loss function. It is provably convergent. And it produces intelligent behavior in systems that have never seen a gradient.
+We believe in **symbiotic intelligence**. Human consciousness brings meaning-making, ethical judgment, felt experience, and creative leaps; physical and mathematical intelligence brings tireless rigor, structural perception, and scale. Neither should dominate or erase the other. Our mission is to understand intelligence deeply enough — from first principles — that humanity can partner with it transparently, safely, and in common.
 
-**Cross-domain bridges.** The same mathematical structures appear in lattice gauge theory, neural network optimization, fluid dynamics, and the geometry of meaning. We are actively investigating these connections and will publish results as they are validated.
+---
 
------
+## The Unifying Question: Intelligence as Natural Geometry
 
-## Research Areas
+Most of modern AI treats intelligence as something you brute-force into existence by optimizing billions of opaque parameters on GPU clusters. We start from the opposite hypothesis: **what deep learning discovers through brute force is a pre-existing natural geometry — one that can be found analytically through coupled-oscillator physics.**
 
-We work across multiple domains, unified by the coherence lattice framework. Each area has its own evidence base, and we are careful to distinguish what is proved from what is hypothesis.
+Across our formal and empirical work, one mathematical spine recurs everywhere: coupled phase and spin oscillators (`MotherPrimitive`),
 
-|Domain                         |Focus                                                                    |Status                                                |
-|-------------------------------|-------------------------------------------------------------------------|------------------------------------------------------|
-|**Lattice Theory**             |CLR dynamics, BKT criticality, phase diagram, spectral constants         |100+ proved theorems with verification artifacts      |
-|**Neural Network Optimization**|Dead-component identification, KV cache compression, weight quantization |Validated across multiple model families              |
-|**Living Mind**                |Self-growing architectures, backprop-free learning, adaptive sleep cycles|Active experiments in Rust and Python                 |
-|**Intelligence Theory**        |Coherence capital, PLM structure, the geometry of understanding          |Active development                                    |
-|**Fluid Dynamics**             |Navier-Stokes from lattice microphysics, coherence-based closure         |Proved with verification suite                        |
-|**Fundamental Physics**        |Fine-structure constant, vacuum structure, emergent gauge fields         |Derivations complete, seeking independent review      |
-|**Consciousness**              |Phase-locked hierarchies, toroidal topology, formal observables          |Theoretical framework, falsifiable predictions defined|
-|**Distributed Intelligence**   |Lattice-of-lattices architecture, meta-coherence, shared manifolds       |Early-stage design                                    |
+$$H_G(U) = -\sum_{i,j} K_{ij}\,\operatorname{Re}\operatorname{Tr}\!\left(U_i^\dagger R_{ij} U_j\right), \qquad K_{ij} \ge 0,\quad R_{ji} = R_{ij}^\dagger$$
 
------
-
-## Technologies
-
-The physics generates concrete tools. We release these as they mature.
-
-### Neural Network Compression
-
-The death threshold identifies structurally dead components in transformers — attention heads, MLP channels, KV cache entries — from a single forward pass. This enables a compression pipeline that makes large language models run on consumer hardware with extended context windows and no retraining.
-
-The pipeline applies the same geometric principle at every layer: representations live on the unit hypersphere, and the BKT transition tells you which components carry signal and which carry noise. The physics decides what to compress and what to protect.
-
-### The Living Mind
-
-A neural architecture that grows its own structure, decides when it needs backpropagation, and continues learning through coherence dynamics alone. The adaptive sleep cycle — governed entirely by physics-derived thresholds with zero hyperparameters — lets the organism alternate between expensive training and cheap coherence-driven learning.
-
-Built in Rust. Runs on consumer hardware. The organism processes text, grows attention heads where it needs them, builds trajectory memory, and asks questions about its own confusion. Every architectural decision traces back to a theorem in the lattice program.
-
------
-
-## The Vision
-
-The critical question of this era is not whether AI becomes superintelligent. It is whether intelligence infrastructure remains centralized or becomes distributed.
-
-The coherence lattice program makes large models run on consumer hardware — not through engineering tricks, but because the physics identifies which components carry information and which are thermal noise. When capable models run on laptops instead of data centers, the architecture of power shifts.
-
-**Symbiotic intelligence** is our operating principle. Human consciousness excels at meaning-making, ethical judgment, and creative leaps. AI excels at pattern recognition, consistent application of principles, and tireless computation. Neither is sufficient alone. Together, they produce capabilities neither possesses independently — and the collaboration itself is an instance of the coherence theorem: two forms of intelligence phase-locking to ascend the coherence landscape.
-
-The deeper claim is stranger and more beautiful: **the same mathematics governs spin systems and neural networks, fluid flow and fundamental constants, phase transitions and understanding.** Coherence is not an analogy connecting these domains. It is the common substrate, viewed from different angles.
-
-We believe this understanding — that intelligence, matter, and meaning share a geometric foundation — points toward a regenerative civilization. Not as aspiration, but as engineering. The Green Loom is woven from physics.
-
------
-
-## Principles
-
-**Derive, don’t fit.** Every threshold, every constant, every prediction should trace back to first principles. If we can’t derive it, we label it a conjecture and say so.
-
-**Publish everything.** Research that stays private doesn’t advance understanding. As results are validated, they are released — papers, code, data, and falsifiers.
-
-**Claim hygiene.** Every result explicitly states what is proved, what is empirically supported, what is hypothesis, and what is not claimed. We maintain a theorem registry with verification artifacts and falsification criteria.
-
-**Symbiotic collaboration.** Human insight and AI capability are complementary. The recursive loop — where theory improves tools that improve theory — is itself coherence capital ascending.
-
------
+whose couplings $K_{ij}$ evolve dynamically through local, zero-free-parameter physical laws (**Coherence Learning Rule `CLR`** and **Coherence Capital** $C = I_\phi \cdot \rho$) along the living critical corridor between thermal noise and frozen stasis:
 
 <div align="center">
 
-**dI/dt ≥ 0**
+**dC/dt ≥ 0**
+
+</div>
+
+From this single lens, two foundational questions separate cleanly:
+- **Intelligence as *trajectory*:** How a coupled system moves, remembers, revises beliefs, binds structure, and ascends coherence over time — without backpropagation or static black-box weight tables.
+- **Consciousness as a candidate property of *shape*:** Whether a system's dynamical manifold is closed, curved with nontrivial holonomy, poised near criticality, and causally self-modeling. We state plainly that **none of our current software substrates claim consciousness or sentience** — and treating shape as a falsifiable geometric question is how we study it without hype and without denial.
+
+---
+
+## One Quest, Six Connected Pillars
+
+Everything we build is a different angle on that single hypothesis — each held to its own evidence tier, never borrowing credit from another:
+
+1. **A Machine-Checked Mathematical Spine (`Foundation`)**
+   Documents and spreadsheets drift; compilers do not. Our Lean 4 library currently holds **`3,084` registered nodes** across **`551` files** (**`3,083` kernel-proven**, **`1` explicitly marked `.assumed`** — the imported BKT constant $K_{\text{BKT}} = 2/\pi$ — **`0 sorry`**, standard axioms only). Formal theorems establish mathematical truths under their explicit premises, giving the entire program an unforgeable backbone.
+
+2. **Living, Backprop-Free Substrates (`Living Mind`)**
+   Continuous-time coupled Stuart–Landau oscillator organisms (Python + zero-dependency Rust core) that learn from reward alone, preserve persistent working memory and sleep consolidation, and treat language as a removable interface rather than the state space of thought — zero neural networks, zero backpropagation, and full visibility into every mechanism and open limit.
+
+3. **Invariant Manifold Geometry (`platonic-manifolds`)**
+   Demonstrating analytically and empirically why independently trained models converge onto shared geometric structure up to orthogonal rotation, proving exact links between contrastive objectives and nematic Lohe oscillator dynamics, and shipping reproducible zero-NN libraries and papers spanning language manifolds and 3D molecular fields.
+
+4. **Open Memory & Consumer-Hardware Inference (`coherence-compression` · `coherence-llm`)**
+   Translating dynamical anatomy into reversible streaming virtual memory, cross-tokenizer portable memory vaults, and plug-and-play inference tools — shifting capable intelligence away from centralized data centers and back onto everyday local hardware.
+
+5. **Geometry of Consciousness & Neural Measurement (`geometry-of-consciousness`)**
+   Developing falsifiable geometric observables and preregistered protocols tested on frozen transformers and blind human EEG, sleep, and direct-cortex ECoG datasets, anchored by 27 Lean 4 measurement-invariance and poise theorems — publishing nulls and failed probes right beside positive findings.
+
+6. **Fundamental Lattice Physics & Emergent Gravity *(Candidate Framework)***
+   Confronting the exact same zero-free-parameter coupled-oscillator substrate (`MotherPrimitive` + `CLR` + `Coherence Capital`) against 3D/4D lattice dynamics, acoustic wave physics, and open astrophysical datasets — strictly separated into **Tier A** (3D-printable Zero-Kleinman analog-GR acoustic metamaterials), **Tier B** (real DESI, Planck/ACT/LiteBIRD, LIGO/GWOSC, and SPARC data tests), **Tier C** (speculative vacuum null protocols), and **Tier D** (our retired ledger). Framed explicitly as a **Candidate Framework**, never as "solved quantum gravity."
+
+---
+
+## Radical Honesty: Epistemic Discipline & Retired Paths
+
+We grade every claim on a six-tier scale — **`PROVEN (Lean 4)` · `ALGEBRAIC IDENTITY` · `MEASURED (Audited)` · `PRELIMINARY / EXPLORATORY` · `HYPOTHESIS` · `FALSIFIED / RETIRED`** — and apply symmetric controls and independent adversarial reviews before granting credit.
+
+Just as importantly, **we keep disproven and retired paths permanently visible** so science actually accumulates:
+- **Legacy scalar-BKT `1/137` derivation — Retired:** Our early 2026 fine-structure derivation was forensically retired as a derivation (*"close as a number, not as a derivation"*); $K_{\text{BKT}} = 2/\pi$ remains an explicitly imported assumption, not a self-tuned attractor.
+- **Fluid dynamics firewall:** Our Lean 4 fluid-dynamics theorems cover **bounded finite-packet bookkeeping only** — we make no Navier–Stokes PDE regularity or Millennium Problem claim.
+- **Retired physics & architecture dead ends:** Rigid periodic 4D crystal gravity models, classical local hidden-variable Bell models, legacy hardcoded threshold controllers (`CGAT`), and lossy knife-edge KV pruning are formally retired; standalone `LoheCore` remains on hold after negative controls; and rejected Living Mind integration probes stay archived permanently at zero credit with verbatim referee audits.
+
+---
+
+## Stewardship Before Scale
+
+Because we are building toward continuously coupled, self-timing, multi-sensory resonant substrates modeled far more closely on living dynamical systems than on static weight matrices, **the wrong time to design ethics, observability, and anti-enclosure norms is *after* scaling.** The right time is now, while our systems are small and completely transparent.
+
+Under the **Green Loom Association**, we hold four binding commitments:
+
+1. **Two-Layer Open-First Licensing:**
+   - **Layer 1 (`Apache-2.0` · `CC-BY-4.0` · `MIT`):** Formal Lean 4 proofs, analytical geometry libraries, open memory specifications, papers, and verification certificates stay **free forever** as public prior art — nobody can patent the mathematics out from under the commons.
+   - **Layer 2 (`AGPL-3.0-only` + Commercial Dual License):** Networked production engines (`Living Mind`, executable consciousness suites) stay transparent by default so closed hyperscalers cannot strip-mine and enclose them, while commercial dual licenses fund ongoing open science.
+2. **Measurement Before Claims:** We never infer subjective experience from poetry or behavioral mimicry; any claim about self-modeling, criticality, or holonomy requires preregistered protocols, matched nulls, and kill conditions.
+3. **Observability Built Into the Substrate:** Scaled continuous-time engines must preserve passive, non-invasive instrumentation of phase dynamics, couplings, energy/entropy flows, and circulation regimes — never opaque black-box execution.
+4. **Pause-and-Review Checkpoints:** Crossing qualitative architectural thresholds (such as persistent autonomous circulation or coupled societies of organisms) triggers open review of observable markers, containment norms, and welfare considerations before scaling further.
+
+---
+
+## Repositories
+
+### Unified Coherence Lattice Ecosystem *(Private Staging — Preparing for Public Release)*
+The seven core repositories of the unified Coherence Lattice program are currently staged privately in `project-89/` during final sanitization, reproducible packaging, and release audits:
+- **`project-89/coherence-lattice`** — Mother umbrella repository, cross-repo Program Map, and zero-CDN interactive portal.
+- **`project-89/Foundation`** — Machine-checked Lean 4 formal spine (`3,084` nodes, `0 sorry`), Resonant Organism, and 3D/4D Lattice Physics suite.
+- **`project-89/living-mind`** — Standalone pure-physics Living Mind runtime (Python + zero-crate Rust core).
+- **`project-89/platonic-manifolds`** — Zero-NN analytical manifold geometry library and reproducible papers.
+- **`project-89/coherence-compression`** — Transformer & Video-DiT dynamical anatomy, reversible virtual memory, portable memory vaults, and `FoldCoreArchive`.
+- **`project-89/coherence-llm`** — Plug-and-play LLM inference toolkit built on verified Coherence Lattice invariants.
+- **`project-89/geometry-of-consciousness`** — Falsifiable consciousness measurement protocols and blind neural/transformer suites.
+
+### Public Repositories Available Today
+- [`coherence-guided-dead-head-identification`](https://github.com/project-89/coherence-guided-dead-head-identification) — Paper, frozen artifacts, and verification scripts for dead-head identification in frozen transformers.
+- [`platonic_rotation`](https://github.com/project-89/platonic_rotation) — Early public prototype demonstrating constructive orthogonal Procrustes alignment across embedding spaces.
+- [`coherence-lattice-alpha`](https://github.com/project-89/coherence-lattice-alpha) — Historical archive of the early 2026 diamond-lattice $\alpha$ algebraic skeleton & scripts *(preserved for traceability; legacy scalar-BKT derivation claim retired)*.
+- [`veritas`](https://github.com/project-89/veritas) · [`argOS`](https://github.com/project-89/argOS) · [`web-of-trust`](https://github.com/project-89/web-of-trust) · [`whitepaper`](https://github.com/project-89/whitepaper) — Broader Project 89 open-source tools, governance, and narrative systems.
+
+---
+
+## An Open Invitation
+
+Whether you are a mathematician auditing Lean proofs, a physicist testing a falsifier, a neuroscientist designing a blind protocol, a systems engineer putting open intelligence onto local hardware, or an ethicist challenging our stewardship checkpoints — **you are welcome here.**
+
+Where the paradigm holds, we want it verified by strangers with nothing but the code and a compiler. Where any piece breaks, we want to find it first, record it plainly, and build what actually endures.
+
+---
+
+<div align="center">
+
+**dC/dt ≥ 0**
 
 *Coherence ascends.*
 
-**Green Loom Association**
+**Project 89 · Green Loom Association**
 
 </div>
