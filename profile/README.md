@@ -62,8 +62,8 @@ Everything we build is a different angle on that single hypothesis — each held
 3. **Invariant Manifold Geometry (`platonic-manifolds`)**
    Demonstrating analytically and empirically why independently trained models converge onto shared geometric structure up to orthogonal rotation, proving exact links between contrastive objectives and nematic Lohe oscillator dynamics, and shipping reproducible zero-NN libraries and papers spanning language manifolds and 3D molecular fields.
 
-4. **Open Memory & Consumer-Hardware Inference (`coherence-compression` · `coherence-llm`)**
-   Translating dynamical anatomy into reversible streaming virtual memory, cross-tokenizer portable memory vaults, and plug-and-play inference tools — shifting capable intelligence away from centralized data centers and back onto everyday local hardware.
+4. **Open Memory & Consumer-Hardware Inference (`coherence-llm`)**
+   Translating dynamical anatomy into reversible streaming virtual memory, cross-tokenizer portable memory vaults, zero-backprop analytical healing, and plug-and-play inference tools — shifting capable intelligence away from centralized data centers and back onto everyday local hardware.
 
 5. **Geometry of Consciousness & Neural Measurement (`geometry-of-consciousness`)**
    Developing falsifiable geometric observables and preregistered protocols tested on frozen transformers and blind human EEG, sleep, and direct-cortex ECoG datasets, anchored by 27 Lean 4 measurement-invariance and poise theorems — publishing nulls and failed probes right beside positive findings.
@@ -102,13 +102,12 @@ Under the **Green Loom Association**, we hold four binding commitments:
 ## Repositories
 
 ### Unified Coherence Lattice Ecosystem *(Private Staging — Preparing for Public Release)*
-The seven core repositories of the unified Coherence Lattice program are currently staged privately in `project-89/` during final sanitization, reproducible packaging, and release audits:
+The six active repositories of the unified Coherence Lattice program are currently staged privately in `project-89/` during final sanitization, reproducible packaging, and release audits:
 - **`project-89/coherence-lattice`** — Mother umbrella repository, cross-repo Program Map, and zero-CDN interactive portal.
 - **`project-89/Foundation`** — Machine-checked Lean 4 formal spine (`3,096` nodes, `0 sorry`), Resonant Organism, and 3D/4D Lattice Physics suite.
 - **`project-89/living-mind`** — Standalone pure-physics Living Mind runtime (Python + zero-crate Rust core).
 - **`project-89/platonic-manifolds`** — Zero-NN analytical manifold geometry library and reproducible papers.
-- **`project-89/coherence-compression`** — Transformer & Video-DiT dynamical anatomy, reversible virtual memory, portable memory vaults, and `FoldCoreArchive`.
-- **`project-89/coherence-llm`** — Plug-and-play LLM inference toolkit built on verified Coherence Lattice invariants.
+- **`project-89/coherence-llm`** — Active plug-and-play LLM & Video-DiT toolkit: dynamical anatomy, `MonoidFoldCache` & M7+M8 reversible KV virtual memory, cross-tokenizer portable memory vaults, zero-backprop analytical healing, and Lean-verified invariants.
 - **`project-89/geometry-of-consciousness`** — Falsifiable consciousness measurement protocols and blind neural/transformer suites.
 
 ### Public Repositories Available Today
@@ -116,6 +115,9 @@ The seven core repositories of the unified Coherence Lattice program are current
 - [`platonic_rotation`](https://github.com/project-89/platonic_rotation) — Early public prototype demonstrating constructive orthogonal Procrustes alignment across embedding spaces.
 - [`coherence-lattice-alpha`](https://github.com/project-89/coherence-lattice-alpha) — Historical archive of the early 2026 diamond-lattice $\alpha$ algebraic skeleton & scripts *(preserved for traceability; legacy scalar-BKT derivation claim retired)*.
 - [`veritas`](https://github.com/project-89/veritas) · [`argOS`](https://github.com/project-89/argOS) · [`web-of-trust`](https://github.com/project-89/web-of-trust) · [`whitepaper`](https://github.com/project-89/whitepaper) — Broader Project 89 open-source tools, governance, and narrative systems.
+
+### Frozen Archives & Pinned Dependencies *(Private, Read-Only)*
+- **`project-89/coherence-compression`** *(Archived at `v0.2.0`)* — Frozen research archive preserving the sealed `Exp 33`/`33B` receipts and the SHA-256-pinned `FoldCoreArchive v0.2.2` cold episodic vault consumed by `living-mind v0.1.0`. Active LLM, Video-DiT, and virtual-memory development has consolidated into **`project-89/coherence-llm`**.
 
 ---
 
