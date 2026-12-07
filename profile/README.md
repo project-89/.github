@@ -31,7 +31,9 @@ Most of modern AI treats intelligence as something you brute-force into existenc
 
 Across our formal and empirical work, one mathematical spine recurs everywhere: coupled phase and spin oscillators (`MotherPrimitive`),
 
-$$H_G(U) = -\sum_{i,j} K_{ij}\,\operatorname{Re}\operatorname{Tr}\!\left(U_i^\dagger R_{ij} U_j\right), \qquad K_{ij} \ge 0,\quad R_{ji} = R_{ij}^\dagger$$
+$$
+H_G(U) = -\sum_{i,j} K_{ij}\,\mathrm{Re}\,\mathrm{Tr}\!\left(U_i^\dagger R_{ij} U_j\right), \qquad K_{ij} \ge 0,\quad R_{ji} = R_{ij}^\dagger
+$$
 
 whose couplings $K_{ij}$ evolve dynamically through local, zero-free-parameter physical laws (**Coherence Learning Rule `CLR`** and **Coherence Capital** $C = I_\phi \cdot \rho$) along the living critical corridor between thermal noise and frozen stasis:
 
