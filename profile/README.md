@@ -54,7 +54,7 @@ From this single lens, two foundational questions separate cleanly:
 Everything we build is a different angle on that single hypothesis — each held to its own evidence tier, never borrowing credit from another:
 
 1. **A Machine-Checked Mathematical Spine (`Foundation`)**
-   Documents and spreadsheets drift; compilers do not. Our Lean 4 library currently holds **`3,155` registered nodes** across **`562` files** (**`3,154` kernel-proven**, **`1` explicitly marked `.assumed`** — the imported BKT constant $K_{\text{BKT}} = 2/\pi$ — **`0 sorry`**, standard axioms only). Formal theorems establish mathematical truths under their explicit premises, giving the entire program an unforgeable backbone.
+   Documents and spreadsheets drift; compilers do not. Our Lean 4 library currently holds **`3,163` registered nodes** across **`564` files** (**`3,162` kernel-proven**, **`1` explicitly marked `.assumed`** — the imported BKT constant $K_{\text{BKT}} = 2/\pi$ — **`0 sorry`**, standard axioms only). Formal theorems establish mathematical truths under their explicit premises, giving the entire program an unforgeable backbone.
 
 2. **Living, Backprop-Free Substrates (`Living Mind`)**
    Continuous-time coupled Stuart–Landau oscillator organisms (Python + zero-dependency Rust core) that learn from reward alone, preserve persistent working memory and sleep consolidation, and treat language as a removable interface rather than the state space of thought — zero neural networks, zero backpropagation, and full visibility into every mechanism and open limit.
@@ -104,7 +104,7 @@ Under the **Green Loom Association**, we hold four binding commitments:
 ### Unified Coherence Lattice Ecosystem *(Private Staging — Preparing for Public Release)*
 The six active repositories of the unified Coherence Lattice program are currently staged privately in `project-89/` during final sanitization, reproducible packaging, and release audits:
 - **`project-89/coherence-lattice`** — Mother umbrella repository, cross-repo Program Map, and zero-CDN interactive portal.
-- **`project-89/Foundation`** — Machine-checked Lean 4 formal spine (`3,155` nodes, `0 sorry`), Resonant Organism, and 3D/4D Lattice Physics suite.
+- **`project-89/Foundation`** — Machine-checked Lean 4 formal spine (`3,163` nodes, `0 sorry`), Resonant Organism, and 3D/4D Lattice Physics suite.
 - **`project-89/living-mind`** — Standalone pure-physics Living Mind runtime (Python + zero-crate Rust core).
 - **`project-89/platonic-manifolds`** — Zero-NN analytical manifold geometry library and reproducible papers.
 - **`project-89/coherence-llm`** — Active plug-and-play LLM & Video-DiT toolkit: dynamical anatomy, `MonoidFoldCache` & M7+M8 reversible KV virtual memory, cross-tokenizer portable memory vaults, zero-backprop analytical healing, and Lean-verified invariants.
